@@ -2,7 +2,7 @@
 #
 # 范围：libmcp 静态库 + libmcp_unittest（gtest，受 with_tests 开关守护）。
 #
-# 依赖链路：libca 0.0.7 经 root xmake.lua 的 add_repositories(luiox-repo) 从
+# 依赖链路：libca 0.0.17 经 root xmake.lua 的 add_repositories(luiox-repo) 从
 # github.com/luiox/luiox-repo 拉取包定义，再由 xrepo git 直连克隆
 # github.com/luiox/libca 源码构建。因此本 CI 同时充当「公开包链路」的
 # 端到端验证：任何一个定义/版本/依赖环节断了，这里最先红。

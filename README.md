@@ -48,7 +48,7 @@ xmake ≥ 2.8.3，包定义来自 [luiox-repo](https://github.com/luiox/luiox-re
 
 ```lua
 add_repositories("luiox-repo https://github.com/luiox/luiox-repo.git")
-add_requires("libmcp 0.1.0")
+add_requires("libmcp 0.1.1")
 
 target("app")
     set_kind("binary")
